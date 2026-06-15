@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Gamepad Cursor</string>
+    <string name="accessibility_service_label">Управление курсором геймпадом</string>
+    <string name="accessibility_service_description">Позволяет управлять курсором на экране с помощью джойстика 8BitDo Lite SE или другого Bluetooth/USB-геймпада в фоновом режиме.</string>
+</resources>

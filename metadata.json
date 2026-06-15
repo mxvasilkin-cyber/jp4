@@ -1,0 +1,6 @@
+{
+  "name": "Gamepad Cursor",
+  "description": "An accessibility-powered background service that lets you control a virtual cursor on top of all applications using an 8BitDo Lite SE gamepad or any standard controller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
